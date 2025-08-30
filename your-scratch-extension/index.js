@@ -36,7 +36,7 @@ class Scratch3YourExtension {
 
     // Function name must match opcode
     doFetch({ MY_STRING }) {
-        return fetch("corsproxy.io?url=" + MY_STRING)
+        return fetch("https://corsproxy.io?url=" + MY_STRING)
             .then(response => response.json())
             .then(data => {
                 // Convert object to string so Scratch can display it
